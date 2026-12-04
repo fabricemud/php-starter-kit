@@ -1,0 +1,36 @@
+{
+    "name": "fabricemud/php-starter-kit",
+    "description": "php starter kit de base",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Framework\\": "src/",
+            "App\\": "app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "fabrice mudarhi",
+            "email": "fabricemudarhi@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "php":  ">=8.4",
+        "altorouter/altorouter": "^2.0",
+        "illuminate/database": "^13",
+        "illuminate/container": "^13",
+        "guzzlehttp/psr7": "^3",
+        "league/plates": "^3",
+        "vlucas/valitron": "^1",
+        "spatie/image": "^3",
+        "dompdf/dompdf": "^3"
+    },
+    "require-dev": {
+        "filp/whoops": "^2.19",
+        "phpunit/phpunit": "^13",
+        "fakerphp/faker": "^1",
+        "symfony/var-dumper": "^8"
+    }
+}
