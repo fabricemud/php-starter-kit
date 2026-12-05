@@ -1,0 +1,11 @@
+#!/usr/bin/env php
+<?php
+
+use App\App\Console\Kernel;
+
+
+require_once "vendor/autoload.php";
+
+$app = require_once "bootstrap.php";
+
+exit(new Kernel($app)->handle($argv));

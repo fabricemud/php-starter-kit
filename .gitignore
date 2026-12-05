@@ -1,2 +1,6 @@
-vendor/
+# Composer
+/vendor
 composer.lock
+
+# App
+/logs
